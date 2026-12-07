@@ -20,7 +20,7 @@ Each release includes one file per theme.
 | 1 | Harry Potter | `2-closing-messages-harry-potter.lua` |
 | 2 | Percy Jackson & the Olympians | `2-closing-messages-percy-jackson.lua` |
 | 3 | Diary of a Wimpy Kid | `2-closing-messages-wimpy-kid.lua` |
-| 4 | Warriors (Warrior Cats) | `2-closing-messages-warriors.lua` |
+| 4 | Warriors | `2-closing-messages-warriors.lua` |
 | 5 | The Baby-Sitters Club | `2-closing-messages-baby-sitters-club.lua` |
 | 6 | A Series of Unfortunate Events | `2-closing-messages-unfortunate-events.lua` |
 | 7 | Redwall | `2-closing-messages-redwall.lua` |
@@ -29,6 +29,11 @@ Each release includes one file per theme.
 | 10 | The Last Kids on Earth | `2-closing-messages-last-kids.lua` |
 | 11 | Keeper of the Lost Cities | `2-closing-messages-keeper.lua` |
 | 12 | Artemis Fowl | `2-closing-messages-artemis-fowl.lua` |
+| 13 | Lord of the Rings Trilogy | `2-closing-messages-lord-of-the-rings.lua` |
+| 14 | A Game of Thrones series | `2-closing-messages-game-of-thrones.lua` |
+| 15 | Discworld Series | `2-closing-messages-discworld.lua` |
+| 16 | Dungeon Crawler Carl series | `2-closing-messages-dungeon-crawler-carl.lua` |
+| 17 | The Hitchhiker's Guide to the Galaxy series | `2-closing-messages-hitchhikers-guide.lua` |
 
 **Only one theme file can be installed at a time.** To use more than one
 series, see [Combining themes](#combining-themes).
