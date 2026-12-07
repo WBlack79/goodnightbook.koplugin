@@ -180,6 +180,10 @@ the authors, publishers, or rights holders of any series listed above. All
 series names belong to their respective owners. The messages are original
 text written for this project.
 
+## Credits
+
+Written by Walter Black, working with [Claude](https://claude.ai).
+
 ## License
 
-MIT (see `LICENSE`).
+[AGPL-3.0](LICENSE), the same license as KOReader.
