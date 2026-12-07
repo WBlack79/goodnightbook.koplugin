@@ -1,4 +1,4 @@
-# SImpleUI KOReader Closing Book Messages
+# SimpleUI KOReader Closing Book Message Patch
 
 Replace the plain **"Closing book…"** notice in KOReader with themed messages
 that rotate in order every time you close a book. Twelve book-series themes
