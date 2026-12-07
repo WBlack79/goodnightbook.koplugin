@@ -29,11 +29,11 @@ Each release includes one file per theme.
 | 10 | The Last Kids on Earth | `2-closing-messages-last-kids.lua` |
 | 11 | Keeper of the Lost Cities | `2-closing-messages-keeper.lua` |
 | 12 | Artemis Fowl | `2-closing-messages-artemis-fowl.lua` |
-| 13 | Lord of the Rings Trilogy | `2-closing-messages-lord-of-the-rings.lua` |
-| 14 | A Game of Thrones series | `2-closing-messages-game-of-thrones.lua` |
-| 15 | Discworld Series | `2-closing-messages-discworld.lua` |
-| 16 | Dungeon Crawler Carl series | `2-closing-messages-dungeon-crawler-carl.lua` |
-| 17 | The Hitchhiker's Guide to the Galaxy series | `2-closing-messages-hitchhikers-guide.lua` |
+| 13 | Lord of the Rings | `2-closing-messages-lord-of-the-rings.lua` |
+| 14 | A Game of Thrones | `2-closing-messages-game-of-thrones.lua` |
+| 15 | Discworld | `2-closing-messages-discworld.lua` |
+| 16 | Dungeon Crawler Carl | `2-closing-messages-dungeon-crawler-carl.lua` |
+| 17 | The Hitchhiker's Guide to the Galaxy | `2-closing-messages-hitchhikers-guide-galaxy.lua` |
 
 **Only one theme file can be installed at a time.** To use more than one
 series, see [Combining themes](#combining-themes).
