@@ -2,7 +2,7 @@
 
 A [KOReader](https://koreader.rocks) plugin that replaces the plain **"Closing book…"** notice with rotating goodnight messages themed on your favorite book series.
 
-> *Mischief Managed.* · *Camp Half-Blood Lights Out.* · *Winter Is Coming, Time to Get Under the Covers.* · *Don't Panic, Just Turn Off the Reading Light.*
+> *Mischief Managed.* · *Camp Half-Blood Lights Out.* · *Winter Is Coming.*
 
 Pick one series or mix as many as you like, choose how they rotate, and set how long each message stays on screen. Seventeen series are included, with 50 messages each.
 
