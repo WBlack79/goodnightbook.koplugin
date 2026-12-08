@@ -1,189 +1,132 @@
-# SimpleUI KOReader Closing Book Message Patch
+# Goodnight Book
 
-Replace the plain **"Closing book…"** notice in KOReader with themed messages
-that rotate in order every time you close a book. Twelve book-series themes
-are included:
+A [KOReader](https://koreader.rocks) plugin that replaces the plain **"Closing book…"** notice with rotating goodnight messages themed on your favorite book series.
 
-> *Mischief Managed.* · *Camp Half-Blood Lights Out.* · *Leaping Back to Foxfire Tomorrow.*
+> *Mischief Managed.* · *Camp Half-Blood Lights Out.* · *Winter Is Coming, Time to Get Under the Covers.* · *Don't Panic, Just Turn Off the Reading Light.*
+
+Pick one series or mix as many as you like, choose how they rotate, and set how long each message stays on screen. Seventeen series are included, with 50 messages each.
 
 > **Requires the [SimpleUI plugin](https://github.com/doctorhetfield-cmd/simpleui.koplugin).**
-> This patch only works with the notice that SimpleUI draws. It was built and
-> tested against SimpleUI and will not change KOReader's stock behavior on
-> its own.
+> Goodnight Book works through the "Closing book…" notice that SimpleUI draws. It does not change KOReader's stock behavior on its own.
 
-## Themes
+## Features
 
-Each release includes one file per theme.
+- 17 book-series themes, 850 messages in total
+- Choose any combination of series from a checklist in the menu
+- Three rotation modes: **Interleaved**, **One Series at a Time**, and **Shuffle**
+- Adjustable display time, from SimpleUI's own timing up to 5 seconds
+- **Preview Next Message** to test your setup without closing a book
+- Built-in **Check For Update**
+- Your series, rotation mode, and place in each series are saved between restarts and survive updates
+- No SimpleUI files are edited. Disable or remove the plugin and everything goes back to normal
 
-| # | Series | File |
-|---|--------|------|
-| 1 | Harry Potter | `2-closing-messages-harry-potter.lua` |
-| 2 | Percy Jackson & the Olympians | `2-closing-messages-percy-jackson.lua` |
-| 3 | Diary of a Wimpy Kid | `2-closing-messages-wimpy-kid.lua` |
-| 4 | Warriors | `2-closing-messages-warriors.lua` |
-| 5 | The Baby-Sitters Club | `2-closing-messages-baby-sitters-club.lua` |
-| 6 | A Series of Unfortunate Events | `2-closing-messages-unfortunate-events.lua` |
-| 7 | Redwall | `2-closing-messages-redwall.lua` |
-| 8 | The Mysterious Benedict Society | `2-closing-messages-benedict-society.lua` |
-| 9 | The Penderwicks | `2-closing-messages-penderwicks.lua` |
-| 10 | The Last Kids on Earth | `2-closing-messages-last-kids.lua` |
-| 11 | Keeper of the Lost Cities | `2-closing-messages-keeper.lua` |
-| 12 | Artemis Fowl | `2-closing-messages-artemis-fowl.lua` |
-| 13 | Lord of the Rings | `2-closing-messages-lord-of-the-rings.lua` |
-| 14 | A Game of Thrones | `2-closing-messages-game-of-thrones.lua` |
-| 15 | Discworld | `2-closing-messages-discworld.lua` |
-| 16 | Dungeon Crawler Carl | `2-closing-messages-dungeon-crawler-carl.lua` |
-| 17 | The Hitchhiker's Guide to the Galaxy | `2-closing-messages-hitchhikers-guide-galaxy.lua` |
+## Series included
 
-**Only one theme file can be installed at a time.** To use more than one
-series, see [Combining themes](#combining-themes).
+| | | |
+|---|---|---|
+| Artemis Fowl | The Baby-Sitters Club | Diary of a Wimpy Kid |
+| Discworld | Dungeon Crawler Carl | A Game of Thrones |
+| Harry Potter | The Hitchhiker's Guide to the Galaxy | Keeper of the Lost Cities |
+| The Last Kids on Earth | The Lord of the Rings | The Mysterious Benedict Society |
+| The Penderwicks | Percy Jackson & the Olympians | Redwall |
+| A Series of Unfortunate Events | Warriors | |
 
 ## Requirements
 
 - The latest version of KOReader
-- The **SimpleUI** plugin, v3.1.1 or later, installed and enabled
-- In SimpleUI's Home Screen settings, **Closing Book Notice** turned on
-  (set to *Always*, or *Gesture only* if you close books with a gesture)
-- SimpleUI's option to show the book cover when closing turned **off**,
-  since the cover replaces the notice
-
-Tested on: a Kindle Paperwhite with the latest KOReader and SimpleUI v3.1.1.
+- The **SimpleUI** plugin ([v3.1.1](https://github.com/doctorhetfield-cmd/simpleui.koplugin) was used for development), installed and enabled
+- In SimpleUI's Home Screen settings, **Closing Book Notice** turned on (set to *Always*, or *Gesture only* if you close books with a gesture)
+- SimpleUI's option to show the book cover when closing turned **off**, because the cover replaces the notice
 
 ## Installation
 
-1. Download the theme you want from the **Releases** page.
-2. Connect your e-reader and open the KOReader folder.
-3. Create a folder named `patches` inside `koreader/` if it doesn't exist.
-4. Copy **one** theme file into `koreader/patches/`.
-5. Restart KOReader.
-6. Open a book and close it. You should see a message from your theme.
+1. Download `goodnightbook.koplugin.zip` from the [Releases](https://github.com/WBlack79/goodnightbook.koplugin/releases) page and extract it. You get a folder named `goodnightbook.koplugin`.
+2. Connect your e-reader and open the `koreader` folder.
+3. Copy the **`goodnightbook.koplugin` folder** into `koreader/plugins/`.
+4. Restart KOReader.
 
-## Switching themes
+The folder must sit directly inside `plugins/`. If your extraction tool creates a folder inside a folder, move the inner `goodnightbook.koplugin` up so the path is `koreader/plugins/goodnightbook.koplugin/main.lua`.
 
-Delete the current theme file from `koreader/patches/`, copy in a different
-one, and restart KOReader.
+If you previously used any standalone "closing messages" patch files from `koreader/patches/`, delete them first. A patch and this plugin would both try to change the same notice.
 
-## Combining themes
+## Getting started
 
-Only one patch file can run at a time, because two files wrapping the same
-notice would conflict. To get messages from several series, merge their
-message lists into a single new file:
+Goodnight Book is **off by default**. After installing:
 
-1. Open one theme file in a plain text editor (Notepad, Notepad++, VS Code,
-   TextEdit in plain-text mode). Don't use Word or other word processors.
-   This will be your base file.
-2. Find the message list near the top of the file. It looks like this:
+1. Open the main menu and go to **Tools → Goodnight Book**.
+2. Open **Series** and tick the series you want.
+3. Turn on **Enable Goodnight Book**.
+4. Close a book. You should see a message from your series.
 
-   ```lua
-   local MESSAGES = {
-       "Mischief Managed.",
-       "Until the Next Term at Hogwarts.",
-   }
-   ```
+Not sure it's working? Tap **Preview Next Message** to see what comes next.
 
-3. Open a second theme file and copy the message lines inside its
-   `MESSAGES` list. Copy only the lines between `local MESSAGES = {` and the
-   closing `}`.
-4. Paste them into the base file's list, just above its closing `}`. Each
-   message must be in double quotes and end with a comma:
+## Menu guide
 
-   ```lua
-   local MESSAGES = {
-       -- Harry Potter
-       "Mischief Managed.",
-       "Until the Next Term at Hogwarts.",
-       -- Percy Jackson
-       "Camp Half-Blood Lights Out.",
-       "Seaweed Brain Is Logging Off.",
-   }
-   ```
+Everything is under **Tools → Goodnight Book**:
 
-   Lines starting with `--` are comments and are ignored, so you can use
-   them to label each section.
-5. Repeat steps 3 and 4 for every other theme you want to include.
-6. Use **Save As** and name the new file `2-closing-messages-custom.lua`
-   (any name works as long as it starts with `2-` and ends in `.lua`).
-   - In Windows Notepad, set "Save as type" to *All files* so it doesn't
-     add `.txt`.
-   - If you can't see file extensions in Windows, turn on
-     *View → Show → File name extensions* in File Explorer to check.
-7. In `koreader/patches/`, **remove every other `closing-messages` file** and
-   keep only your combined file.
-8. Restart KOReader.
+| Item | What it does |
+|---|---|
+| **Enable Goodnight Book** | The on/off switch. Turning it off keeps all your choices and brings back SimpleUI's plain "Closing book…". |
+| **Series** | A checklist of every series, with **Select All** and **Select None** at the top. The menu line shows how many are selected. |
+| **Rotation** | How messages are chosen when more than one series is ticked. See below. |
+| **Display Time** | How long the message stays on screen. See below. |
+| **Preview Next Message** | Shows the message that will appear next, without using it up. |
+| **SimpleUI: Connected** | A status line. It reads **Not detected** if SimpleUI isn't installed or enabled. Tap it for details. |
+| **Check For Update** | Looks for a newer release on GitHub. |
+| **About** | Version, GitHub link, and license. |
 
-Messages play in the order they appear in the list. To mix series instead of
-playing one after another, interleave the lines when you paste them.
+If you enable the plugin without ticking any series, it does nothing and the normal notice keeps showing.
 
-If a message contains a double quote, write it as `\"`. Apostrophes are fine.
+### Rotation modes
 
-### About the saved position
+- **Interleaved** (default): one message from each selected series in turn. With Harry Potter, Redwall, and Discworld ticked, you get one from each, then back to Harry Potter, and so on.
+- **One Series at a Time**: all 50 messages from one series in order, then the next series, and so on.
+- **Shuffle**: random order across every message in your selected series, with no repeats until all of them have been shown.
 
-The patch remembers which message is next, so the sequence continues across
-restarts. This position is shared by all theme files, so right after you
-switch themes or combine files, the first message you see may not be the
-first one in the list. That's harmless. To restart from the top, close
-KOReader and delete the `rotating_close_msg_idx` line from
-`koreader/settings.reader.lua`.
+Each series remembers its own place. Adding or removing a series later doesn't make you lose your spot in the others. Messages within a series always play in order, and a series starts over after its last message.
 
-## Settings
+### Display Time
 
-Open your theme file in a text editor. Near the top is:
+Choose **0, 1, 2, 3, or 5** seconds. This is how long the message stays on screen after SimpleUI would normally have dismissed it. The default is **1 second**. **0** keeps SimpleUI's own timing. Tapping the screen dismisses the message early.
 
-```lua
-local EXTRA_SECONDS = 1
-```
+## Updating
 
-`EXTRA_SECONDS` is how many seconds the message stays on screen after
-SimpleUI would normally dismiss it. **The default is 1 second.** Raise it
-for a longer display, or set it to `0` to keep SimpleUI's own timing.
+Connect to Wi-Fi and open **Tools → Goodnight Book → Check For Update**. If a newer release is available, you can read the release notes and install it from the same screen, then restart KOReader. Your settings are kept.
 
-To change the wording, edit the `MESSAGES` list. Keep each message inside
-quotes and end each line with a comma.
-
-## How it works
-
-- SimpleUI shows the notice through `UI.Notify.sticky`. The patch waits for
-  SimpleUI to load, then swaps the text of the "Closing book…" notice and
-  leaves SimpleUI's own timing alone.
-- Just before SimpleUI dismisses the notice, a matching toast is shown so the
-  message lingers briefly over the Home Screen without flickering.
-- No SimpleUI files are edited, so updating or removing the plugin never
-  leaves anything behind. Delete the patch file and restart to go back to
-  "Closing book…".
+You can also update manually by replacing the `goodnightbook.koplugin` folder with the one from a new release.
 
 ## Troubleshooting
 
-**I still see "Closing book…"**
-- Check that the file is in `koreader/patches/` and ends in `.lua`
-  (not `.lua.txt`).
-- Check that SimpleUI's Closing Book Notice is on and the cover-on-close
-  option is off.
-- Make sure only one `closing-messages` file is in the `patches` folder.
-- Restart KOReader after copying the file.
+**Goodnight Book isn't in the Tools menu**
+- Check that the path is `koreader/plugins/goodnightbook.koplugin/main.lua`, with no extra folder level.
+- Restart KOReader after copying the folder.
 
-**KOReader acts strangely after I combined themes**
-A missing comma or quote in the `MESSAGES` list is the usual cause. Check that
-every line is `"Like this.",` and that the list ends with `}`.
+**I still see "Closing book…"**
+- Make sure **Enable Goodnight Book** is ticked and at least one series is selected. The Series line should not say "none selected".
+- Check that SimpleUI's **Closing Book Notice** is on and its show-cover-on-close option is off.
+- Look at the **SimpleUI** status line. If it says **Not detected**, install and enable SimpleUI and restart.
 
 **The message disappears too quickly**
-Raise `EXTRA_SECONDS`. Tapping the screen dismisses the toast early.
+Raise **Display Time**. Tapping the screen dismisses the message early.
 
 **The message blinks**
-A faint e-ink refresh as the notice hands off is normal. If you see a
-blank frame, please open an issue.
+A faint e-ink refresh as the notice hands off is normal. If you see a blank frame, please open an issue.
+
+## How it works
+
+SimpleUI shows the "Closing book…" notice through a function in its core module. Goodnight Book waits for SimpleUI to load, then wraps that function so the text is swapped for the next goodnight message. Just before SimpleUI dismisses the notice, an identical message is shown for the extra display time, so it lingers over the Home Screen without flickering. Each series lives in a small data file in the plugin's `themes/` folder, so adding or fixing messages never touches the code.
 
 ## Compatibility
 
-This patch hooks internal SimpleUI functions (`Notify.sticky` and
-`Notify.close`). A SimpleUI update that renames them could stop it working.
-Please open an issue with your SimpleUI version if that happens.
+The plugin hooks two internal SimpleUI functions (`Notify.sticky` and `Notify.close`). A SimpleUI update that renames them could stop Goodnight Book from working, and the status line would show **Not detected**. If that happens, please open an issue and include your SimpleUI version.
+
+## Planned
+
+- Custom themes: drop in your own series file
 
 ## Disclaimer
 
-Fan-made and unofficial. This project is not affiliated with or endorsed by
-the authors, publishers, or rights holders of any series listed above. All
-series names belong to their respective owners. The messages are original
-text written for this project.
+Fan-made and unofficial. This project is not affiliated with or endorsed by the authors, publishers, or rights holders of any series listed above. All series names belong to their respective owners. The messages are original text written for this project.
 
 ## Credits
 
