@@ -22,30 +22,16 @@ Pick one series or mix as many as you like, choose how they rotate, and set how 
 
 ## Series included
 
-| Series | File in `themes/` |
-|---|---|
-| Artemis Fowl | `artemis-fowl.lua` |
-| The Baby-Sitters Club | `baby-sitters-club.lua` |
-| The Chronicles of Narnia | `chronicles-of-narnia.lua` |
-| Diary of a Wimpy Kid | `diary-of-a-wimpy-kid.lua` |
-| Discworld | `discworld.lua` |
-| Dune | `dune.lua` |
-| Dungeon Crawler Carl | `dungeon-crawler-carl.lua` |
-| Ender's Game | `enders-game.lua` |
-| A Game of Thrones | `game-of-thrones.lua` |
-| Harry Potter | `harry-potter.lua` |
-| The Hitchhiker's Guide to the Galaxy | `hitchhikers-guide.lua` |
-| The Hunger Games | `hunger-games.lua` |
-| Keeper of the Lost Cities | `keeper-of-the-lost-cities.lua` |
-| The Last Kids on Earth | `last-kids-on-earth.lua` |
-| The Lord of the Rings | `lord-of-the-rings.lua` |
-| The Mysterious Benedict Society | `benedict-society.lua` |
-| The Penderwicks | `penderwicks.lua` |
-| Percy Jackson & the Olympians | `percy-jackson.lua` |
-| Redwall | `redwall.lua` |
-| A Series of Unfortunate Events | `unfortunate-events.lua` |
-| Warriors | `warriors.lua` |
-| The Wheel of Time | `wheel-of-time.lua` |
+| | | |
+|---|---|---|
+| Artemis Fowl | The Baby-Sitters Club | The Chronicles of Narnia |
+| Diary of a Wimpy Kid | Discworld | Dune |
+| Dungeon Crawler Carl | Ender's Game | A Game of Thrones |
+| Harry Potter | The Hitchhiker's Guide to the Galaxy | The Hunger Games |
+| Keeper of the Lost Cities | The Last Kids on Earth | The Lord of the Rings |
+| The Mysterious Benedict Society | The Penderwicks | Percy Jackson & the Olympians |
+| Redwall | A Series of Unfortunate Events | Warriors |
+| The Wheel of Time | | |
 
 ## Requirements
 
@@ -108,7 +94,7 @@ Choose **0, 1, 2, 3, or 5** seconds. This is how long the message stays on scree
 
 To stop seeing a series, you don't need to delete anything: open **Tools → Goodnight Book → Series** and untick it.
 
-To remove a series from the plugin completely, **delete its `.lua` file** from `koreader/plugins/goodnightbook.koplugin/themes/` (the file names are in the table above) and restart KOReader. The series disappears from the Series list, and every other series keeps working as before.
+To remove a series from the plugin completely, **delete its `.lua` file** from `koreader/plugins/goodnightbook.koplugin/themes/` and restart KOReader. Each file is named after its series, such as `harry-potter.lua` or `lord-of-the-rings.lua`. If you're not sure which file is which, open one in a text editor: the series name is on the first line. The series disappears from the Series list, and every other series keeps working as before.
 
 - Untick the series first, then delete the file. Otherwise, if the file ever comes back, the series would be ticked again.
 - Updating the plugin replaces its whole folder, so a deleted series returns after an update. To keep it gone for good, leave it unticked.
