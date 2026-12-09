@@ -4,6 +4,8 @@ A [KOReader](https://koreader.rocks) plugin that replaces the plain **"Closing b
 
 > *Mischief Managed* · *Camp Half-Blood Lights Out* · *Winter Is Coming* · *Etc...*
 
+<img width="318" height="424" alt="FileManager_2026-12-08_082205" src="https://github.com/user-attachments/assets/1d67d7af-8f4b-46ed-b275-b646b5c99d23" />
+
 Pick one series or mix as many as you like, choose how they rotate, and set how long each message stays on screen. Twenty-two series are included, with up to 50 messages each. No message is repeated across series.
 
 > **Requires the [SimpleUI plugin](https://github.com/doctorhetfield-cmd/simpleui.koplugin).**
