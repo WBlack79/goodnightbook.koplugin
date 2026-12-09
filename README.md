@@ -2,34 +2,50 @@
 
 A [KOReader](https://koreader.rocks) plugin that replaces the plain **"Closing book…"** notice with rotating goodnight messages themed on your favorite book series.
 
-> *Mischief Managed.* · *Camp Half-Blood Lights Out.* · *Winter Is Coming.*
+> *Mischief Managed* · *Camp Half-Blood Lights Out* · *Winter Is Coming*
 
-Pick one series or mix as many as you like, choose how they rotate, and set how long each message stays on screen. Seventeen series are included, with 50 messages each.
+Pick one series or mix as many as you like, choose how they rotate, and set how long each message stays on screen. Twenty-two series are included, with up to 50 messages each. No message is repeated across series.
 
 > **Requires the [SimpleUI plugin](https://github.com/doctorhetfield-cmd/simpleui.koplugin).**
 > Goodnight Book works through the "Closing book…" notice that SimpleUI draws. It does not change KOReader's stock behavior on its own.
 
 ## Features
 
-- 17 book-series themes, 850 messages in total
+- 22 book-series themes with up to 50 messages each, and no line repeated across series
 - Choose any combination of series from a checklist in the menu
 - Three rotation modes: **Interleaved**, **One Series at a Time**, and **Shuffle**
 - Adjustable display time, from SimpleUI's own timing up to 5 seconds
-- **Preview Next Message** to test your setup without closing a book
+- **Preview Message** to see a random message from your selected series without closing a book
 - Built-in **Check For Update**
 - Your series, rotation mode, and place in each series are saved between restarts and survive updates
 - No SimpleUI files are edited. Disable or remove the plugin and everything goes back to normal
 
 ## Series included
 
-| | | |
-|---|---|---|
-| Artemis Fowl | The Baby-Sitters Club | Diary of a Wimpy Kid |
-| Discworld | Dungeon Crawler Carl | A Game of Thrones |
-| Harry Potter | The Hitchhiker's Guide to the Galaxy | Keeper of the Lost Cities |
-| The Last Kids on Earth | The Lord of the Rings | The Mysterious Benedict Society |
-| The Penderwicks | Percy Jackson & the Olympians | Redwall |
-| A Series of Unfortunate Events | Warriors | |
+| Series | File in `themes/` |
+|---|---|
+| Artemis Fowl | `artemis-fowl.lua` |
+| The Baby-Sitters Club | `baby-sitters-club.lua` |
+| The Chronicles of Narnia | `chronicles-of-narnia.lua` |
+| Diary of a Wimpy Kid | `diary-of-a-wimpy-kid.lua` |
+| Discworld | `discworld.lua` |
+| Dune | `dune.lua` |
+| Dungeon Crawler Carl | `dungeon-crawler-carl.lua` |
+| Ender's Game | `enders-game.lua` |
+| A Game of Thrones | `game-of-thrones.lua` |
+| Harry Potter | `harry-potter.lua` |
+| The Hitchhiker's Guide to the Galaxy | `hitchhikers-guide.lua` |
+| The Hunger Games | `hunger-games.lua` |
+| Keeper of the Lost Cities | `keeper-of-the-lost-cities.lua` |
+| The Last Kids on Earth | `last-kids-on-earth.lua` |
+| The Lord of the Rings | `lord-of-the-rings.lua` |
+| The Mysterious Benedict Society | `benedict-society.lua` |
+| The Penderwicks | `penderwicks.lua` |
+| Percy Jackson & the Olympians | `percy-jackson.lua` |
+| Redwall | `redwall.lua` |
+| A Series of Unfortunate Events | `unfortunate-events.lua` |
+| Warriors | `warriors.lua` |
+| The Wheel of Time | `wheel-of-time.lua` |
 
 ## Requirements
 
@@ -58,7 +74,7 @@ Goodnight Book is **off by default**. After installing:
 3. Turn on **Enable Goodnight Book**.
 4. Close a book. You should see a message from your series.
 
-Not sure it's working? Tap **Preview Next Message** to see what comes next.
+Want a taste first? Tap **Preview Message** to see a random message from your selected series.
 
 ## Menu guide
 
@@ -70,8 +86,7 @@ Everything is under **Tools → Goodnight Book**:
 | **Series** | A checklist of every series, with **Select All** and **Select None** at the top. The menu line shows how many are selected. |
 | **Rotation** | How messages are chosen when more than one series is ticked. See below. |
 | **Display Time** | How long the message stays on screen. See below. |
-| **Preview Next Message** | Shows the message that will appear next, without using it up. |
-| **SimpleUI: Connected** | A status line. It reads **Not detected** if SimpleUI isn't installed or enabled. Tap it for details. |
+| **Preview Message** | Shows a random message from your selected series, a different one each time you tap it. It doesn't affect the rotation. |
 | **Check For Update** | Looks for a newer release on GitHub. |
 | **About** | Version, GitHub link, and license. |
 
@@ -80,14 +95,23 @@ If you enable the plugin without ticking any series, it does nothing and the nor
 ### Rotation modes
 
 - **Interleaved** (default): one message from each selected series in turn. With Harry Potter, Redwall, and Discworld ticked, you get one from each, then back to Harry Potter, and so on.
-- **One Series at a Time**: all 50 messages from one series in order, then the next series, and so on.
+- **One Series at a Time**: every message from one series in order, then the next series, and so on.
 - **Shuffle**: random order across every message in your selected series, with no repeats until all of them have been shown.
 
 Each series remembers its own place. Adding or removing a series later doesn't make you lose your spot in the others. Messages within a series always play in order, and a series starts over after its last message.
 
 ### Display Time
 
-Choose **0, 1, 2, 3, or 5** seconds. This is how long the message stays on screen after SimpleUI would normally have dismissed it. The default is **1 second**. **0** keeps SimpleUI's own timing. Tapping the screen dismisses the message early.
+Choose **0, 1, 2, 3, or 5** seconds. This is how long the message stays on screen after SimpleUI would normally have dismissed it. The default is **2 seconds**. **0** keeps SimpleUI's own timing. Tapping the screen dismisses the message early.
+
+## Removing a series
+
+To stop seeing a series, you don't need to delete anything: open **Tools → Goodnight Book → Series** and untick it.
+
+To remove a series from the plugin completely, **delete its `.lua` file** from `koreader/plugins/goodnightbook.koplugin/themes/` (the file names are in the table above) and restart KOReader. The series disappears from the Series list, and every other series keeps working as before.
+
+- Untick the series first, then delete the file. Otherwise, if the file ever comes back, the series would be ticked again.
+- Updating the plugin replaces its whole folder, so a deleted series returns after an update. To keep it gone for good, leave it unticked.
 
 ## Updating
 
@@ -104,7 +128,8 @@ You can also update manually by replacing the `goodnightbook.koplugin` folder wi
 **I still see "Closing book…"**
 - Make sure **Enable Goodnight Book** is ticked and at least one series is selected. The Series line should not say "none selected".
 - Check that SimpleUI's **Closing Book Notice** is on and its show-cover-on-close option is off.
-- Look at the **SimpleUI** status line. If it says **Not detected**, install and enable SimpleUI and restart.
+- Make sure the SimpleUI plugin is installed and enabled, then restart KOReader.
+- Delete any old closing-message patch files from `koreader/patches/`.
 
 **The message disappears too quickly**
 Raise **Display Time**. Tapping the screen dismisses the message early.
@@ -112,13 +137,16 @@ Raise **Display Time**. Tapping the screen dismisses the message early.
 **The message blinks**
 A faint e-ink refresh as the notice hands off is normal. If you see a blank frame, please open an issue.
 
+**I want to reset everything**
+Close KOReader and delete `koreader/settings/goodnightbook.lua`. The plugin goes back to off, with no series selected.
+
 ## How it works
 
 SimpleUI shows the "Closing book…" notice through a function in its core module. Goodnight Book waits for SimpleUI to load, then wraps that function so the text is swapped for the next goodnight message. Just before SimpleUI dismisses the notice, an identical message is shown for the extra display time, so it lingers over the Home Screen without flickering. Each series lives in a small data file in the plugin's `themes/` folder, so adding or fixing messages never touches the code.
 
 ## Compatibility
 
-The plugin hooks two internal SimpleUI functions (`Notify.sticky` and `Notify.close`). A SimpleUI update that renames them could stop Goodnight Book from working, and the status line would show **Not detected**. If that happens, please open an issue and include your SimpleUI version.
+The plugin hooks two internal SimpleUI functions (`Notify.sticky` and `Notify.close`). A SimpleUI update that renames them could stop Goodnight Book from working, in which case the plain "Closing book…" would come back. If that happens, please open an issue and include your SimpleUI version.
 
 ## Planned
 
