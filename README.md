@@ -31,7 +31,7 @@ Pick one series or mix as many as you like, choose how they rotate, and set how 
 | Keeper of the Lost Cities | The Last Kids on Earth | The Lord of the Rings |
 | The Mysterious Benedict Society | The Penderwicks | Percy Jackson & the Olympians |
 | Redwall | A Series of Unfortunate Events | Warriors |
-| The Wheel of Time | More to Come | Requests Welcome |
+| The Wheel of Time | More to Come... | Requests Welcome... |
 
 ## Requirements
 
